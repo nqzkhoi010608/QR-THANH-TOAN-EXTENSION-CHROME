@@ -1,0 +1,39 @@
+name: Báo cáo lỗi (Bug Report)
+description: Gửi báo cáo khi gặp lỗi giao diện, tạo mã QR, đối soát FT hoặc đồng bộ dữ liệu.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã gửi báo cáo lỗi cho **Sổ Tài Khoản QR Chuyển Khoản**! Vui lòng điền rõ thông tin bên dưới để tác giả xử lý nhanh nhất.
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi gặp phải
+      description: Lỗi xảy ra ở màn hình nào (Popup, Toàn màn hình, Tạo QR, Nhật ký FT hay Cài đặt)?
+      placeholder: Ví dụ: Khi bấm nút ... ở dòng cuối thì...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện lỗi
+      placeholder: |
+        1. Mở Extension...
+        2. Bấm vào...
+        3. Thấy lỗi...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản Extension & Chrome
+      placeholder: "Ví dụ: Extension v1.2.5 · Chrome 132 · Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Ảnh chụp màn hình / Console log (nếu có)
+      description: Kéo thả ảnh vào đây (tránh để lộ thông tin nhạy cảm hoặc API Token riêng tư).

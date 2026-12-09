@@ -1,0 +1,28 @@
+name: Khiếu nại, Góp ý & Hỗ trợ
+description: Gửi khiếu nại quyền riêng tư, yêu cầu hỗ trợ cài đặt SePay/Casso/Gmail hoặc đề xuất tính năng mới.
+title: "[Hỗ trợ] "
+labels: ["support"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Phân loại yêu cầu
+      options:
+        - Yêu cầu hỗ trợ cài đặt (SePay / Casso / Gmail / Google Sheet)
+        - Khiếu nại / Quyền riêng tư & Dữ liệu
+        - Đề xuất tính năng mới
+        - Liên hệ hợp tác / Đóng góp khác
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Nội dung chi tiết
+      description: Mô tả rõ vấn đề hoặc yêu cầu hỗ trợ của bạn (tuyệt đối không dán API Token hay Secret Key vào đây).
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Thông tin liên hệ phản hồi (tuỳ chọn)
+      placeholder: Email hoặc tài khoản GitHub của bạn

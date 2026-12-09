@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website Hỗ Trợ & Hướng Dẫn Sử Dụng
+    url: https://nqzkhoi010608.github.io/QR-THANH-TOAN-EXTENSION-CHROME/support/
+    about: Xem câu hỏi thường gặp, hướng dẫn cài đặt SePay/Gmail hoặc gửi phản hồi nhanh.
+  - name: Tài Liệu Hướng Dẫn Chi Tiết
+    url: https://nqzkhoi010608.github.io/QR-THANH-TOAN-EXTENSION-CHROME/guide/
+    about: Hướng dẫn từng bước dùng mã FT, đồng bộ Google Sheet/Drive và Webhook.
