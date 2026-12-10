@@ -29,7 +29,7 @@ body:
     id: version
     attributes:
       label: Phiên bản Extension & Chrome
-      placeholder: "Ví dụ: Extension v1.2.5 · Chrome 132 · Windows 11"
+      placeholder: "Ví dụ: Extension / Mobile PWA v1.3.5 · Chrome 132 / iOS Safari · Windows 11"
     validations:
       required: true
   - type: textarea
